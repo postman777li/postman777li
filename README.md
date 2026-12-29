@@ -1,44 +1,59 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/postman777li/postman777li/main/assets/profile-banner.png" alt="11an · 争者留其名 · Aspiring LLM Algorithm Engineer" width="100%" />
+  <img src="./assets/header-wave.svg" alt="11an · LLM · Agent · RAG · Transformer" width="100%" />
 </p>
 
-以 **大模型算法工程师** 为目标，聚焦大模型在专业场景中的应用、Agent 工作流与文本信息提取。
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3200&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=%3E+Building+hierarchical+LLM+agents+for+law;%3E+Hybrid+RAG+with+Milvus+%2B+BM25;%3E+Long-context+keyword+extraction+with+memory;%3E+Writing+Transformers+from+scratch" alt="Building hierarchical LLM agents for law" />
+</p>
 
-### 核心项目
+## 🎯 研究与工程聚焦
 
-#### [层次化控制法律翻译实验](https://github.com/postman777li/hierarchical_control_legal_transaltion_experiment)
+🔭 **主攻**：专业场景 LLM 应用 · 可控多步 Agent 工作流 · 中文长文本信息提取<br/>
+🧪 **实验**：Milvus / BM25 检索增强 · 系统化消融评测（BLEU / chrF / BERTScore / COMET）<br/>
+🔧 **底层**：手写 Attention、MiniGPT 训练循环、KV Cache 与 Llama 风格 Block
 
-我的主要项目。围绕法律文本翻译，构建 **术语 → 句法 → 篇章** 三层 Agent 工作流，将领域约束、检索与质量评估接入翻译过程。
+## 🚀 代表项目
 
-- **分层控制**：逐层处理术语一致性、句法保真与篇章风格，通过评估反馈改进译文。
-- **检索支持**：结合术语库、翻译记忆、Milvus 向量检索与 BM25，为生成提供领域参考。
-- **实验评估**：设置纯 LLM 基线与渐进式消融配置，包含 BLEU、chrF、BERTScore、COMET 等评估模块及翻译轨迹记录。
+1. [**Hierarchical Legal Translation**](https://github.com/postman777li/hierarchical_control_legal_transaltion_experiment/blob/master/hierarchical_control_legal_transaltion_experiment/README_zh.md) — 术语 / 句法 / 篇章三层法律翻译 Agent，纯 LLM 基线 + 渐进式消融（[消融实验设计](https://github.com/postman777li/hierarchical_control_legal_transaltion_experiment/blob/master/hierarchical_control_legal_transaltion_experiment/ABLATION_EXPERIMENTS.md)）
+2. [**Keyword Extractor**](https://github.com/postman777li/keyword_extractor) — 中文长文本关键词提取，GTM / ESM 双记忆 + MLX 本地 LLM（[代码实现](https://github.com/postman777li/keyword_extractor/tree/master/src/keyword_extractor)）
+3. [**Transformer Learning**](https://github.com/postman777li/transformer-learning) — 逐日手写 [MiniGPT](https://github.com/postman777li/transformer-learning/blob/main/day12/notes.md) / [KV Cache](https://github.com/postman777li/transformer-learning/blob/main/day14/notes.md) / [Llama Block](https://github.com/postman777li/transformer-learning/blob/main/day15/code.py)
 
-[项目说明](https://github.com/postman777li/hierarchical_control_legal_transaltion_experiment/blob/master/hierarchical_control_legal_transaltion_experiment/README_zh.md) · [消融实验设计](https://github.com/postman777li/hierarchical_control_legal_transaltion_experiment/blob/master/hierarchical_control_legal_transaltion_experiment/ABLATION_EXPERIMENTS.md)
+<details>
+<summary>其他工程实践</summary>
 
-#### [Keyword Extractor · 中文关键词提取](https://github.com/postman777li/keyword_extractor)
+- [MyFirst](https://github.com/postman777li/MyFirst) — React / TypeScript、NestJS、Prisma 与 MySQL 全栈实践
+- [8cards](https://github.com/postman777li/8cards) — 永城八张在线游戏的规则梳理、工程结构与交互原型
 
-面向中文与长文本的信息提取工具，包含 **KeyBERT、BERT + 记忆机制、本地 LLM** 等实现路线。
+</details>
 
-- **长文本处理**：滑动窗口编码，结合全局主题记忆（GTM）与实体状态记忆（ESM）汇总跨片段信息。
-- **模型方案**：支持多种 Embedding 模型，并提供基于 MLX 的本地 LLM 提取实现。
-- **工程接口**：提供 Python API、命令行与批量处理，支持自定义词典、停用词及模型对比。
+## 🧰 技术栈
 
-[使用说明](https://github.com/postman777li/keyword_extractor/blob/master/README.md) · [代码实现](https://github.com/postman777li/keyword_extractor/tree/master/src/keyword_extractor)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg" />
+    <img src="./assets/skills-dark.svg" alt="Python · PyTorch · TensorFlow · Docker · Linux · Git · TypeScript · NestJS · MySQL" height="48" />
+  </picture>
+</p>
 
-### 模型学习与实现
+<p align="center">
+  <img src="https://img.shields.io/badge/HuggingFace-1f2937?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/Milvus-1f2937?style=flat-square&logo=milvus&logoColor=00A1EA" alt="Milvus" />
+  <img src="https://img.shields.io/badge/MLX-1f2937?style=flat-square&logo=apple&logoColor=white" alt="MLX" />
+  <img src="https://img.shields.io/badge/RAG_Eval-1f2937?style=flat-square" alt="RAG Eval" />
+</p>
 
-[**Transformer Learning**](https://github.com/postman777li/transformer-learning) — 按天整理的中文图文笔记与代码，覆盖 Attention、MiniGPT、训练与生成、KV Cache，以及 Llama 风格组件。代码按天归档并持续补齐。
+## 📈 GitHub 活跃度
 
-[MiniGPT 训练](https://github.com/postman777li/transformer-learning/blob/main/day12/notes.md) · [KV Cache](https://github.com/postman777li/transformer-learning/blob/main/day14/notes.md) · [Llama 风格 Block](https://github.com/postman777li/transformer-learning/blob/main/day15/code.py)
+<p align="center">
+  <img src="./profile/stats.svg" alt="11an's GitHub Stats" width="49%" />
+  <img src="./profile/top-langs.svg" alt="Most Used Languages" width="49%" />
+</p>
 
-### 其他工程实践
-
-| 项目 | 内容 |
-|---|---|
-| [MyFirst](https://github.com/postman777li/MyFirst) | React / TypeScript、NestJS、Prisma 与 MySQL 全栈实践 |
-| [8cards](https://github.com/postman777li/8cards) | 永城八张在线游戏的规则梳理、工程结构与交互原型 |
-
-### 当前关注
-
-**专业场景中的 LLM 应用** · **Agent 与检索工作流** · **中文长文本信息提取** · **模型训练与推理实践**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
+    <img src="./profile/snake.svg" alt="contribution snake" width="100%" />
+  </picture>
+</p>

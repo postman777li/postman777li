@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="330" viewBox="0 0 1600 330" role="img" aria-label="11an · LLM · Agent · RAG · Transformer">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset=".55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1600V240C1330 320 1120 175 800 235C480 295 280 190 0 255Z" fill="url(#wave)"/>
+  <path d="M0 275C300 215 520 320 820 262C1110 205 1340 330 1600 268V292C1340 345 1110 235 820 290C520 345 300 245 0 300Z" fill="url(#wave)" opacity=".35"/>
+  <text x="800" y="138" text-anchor="middle" font-size="104" font-weight="800" fill="#ffffff" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" letter-spacing="-3">11an</text>
+  <text x="800" y="196" text-anchor="middle" font-size="28" fill="#ffffff" fill-opacity=".85" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" letter-spacing="2">LLM · Agent · RAG · Transformer</text>
+</svg>
